@@ -1,0 +1,13 @@
+{
+    "fields": [{
+            "name": "ctl00$ContentPlaceHolder1$txtadharno",
+            "label": "Your Aadhaar No",
+            "type": "text"
+        },
+        {
+            "name": "ctl00$ContentPlaceHolder1$txtownername",
+            "label": "Name as per Aadhaar",
+            "type": "text"
+        }
+    ]
+}

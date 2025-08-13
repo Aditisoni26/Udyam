@@ -1,0 +1,24 @@
+{
+    "fields": [{
+            "name": "ctl00$ContentPlaceHolder1$txtadharno",
+            "type": "text",
+            "label": "Your Aadhaar No"
+        },
+        {
+            "name": "ctl00$ContentPlaceHolder1$txtownername",
+            "type": "text",
+            "label": "Name as per Aadhaar"
+        },
+        {
+            "name": "ctl00$ContentPlaceHolder1$txtmobile",
+            "type": "text",
+            "label": "Mobile Number"
+        },
+        {
+            "name": "ctl00$ContentPlaceHolder1$chkDeclarationA",
+            "type": "checkbox",
+            "label": "I agree to the declaration"
+        }
+    ],
+    "html": "<p>This is mock HTML response simulating server response for step 1</p>"
+}
